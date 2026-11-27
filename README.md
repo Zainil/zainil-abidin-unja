@@ -1,22 +1,27 @@
 # Hi, I'm Zainil Abidin 👋
 
-### Lecturer | Researcher | AI & Data Science Enthusiast
+### Lecturer | Researcher | AI, NLP & HCI Enthusiast
 
-I am a Lecturer in Information Systems at **Universitas Jambi, Indonesia**, with an academic background in Information Technology.
+I am a Lecturer in Information Systems at **Universitas Jambi, Indonesia**, with an academic background in Informatics and Information Technology.
 
-My interests lie at the intersection of Artificial Intelligence, Natural Language Processing, Machine Learning, and Data Science. I am particularly interested in applying AI to research, education, and the development of solutions for low-resource languages.
+My research interests include Artificial Intelligence, Natural Language Processing (NLP), Human-Computer Interaction (HCI), Machine Learning, and Data Science.
 
-I believe technology and research can create meaningful contributions to society.
+I am particularly interested in developing intelligent systems, exploring human-centered AI, and advancing NLP research for low-resource languages, especially regional languages in Indonesia.
+
+I believe that combining technology, research, and human-centered design can create meaningful solutions for society.
 
 ---
 
 ## 🔬 Research Interests
 
 - **Natural Language Processing (NLP):** Text Classification, Named Entity Recognition, Transformer-based Models, and Language Representation.
+- **Human-Computer Interaction (HCI):** User Experience (UX), Usability Evaluation, Interaction Design, Human-Centered Design, and AI-powered User Interaction.
 - **Artificial Intelligence:** Machine Learning, Deep Learning, and Intelligent Systems.
-- **Data Science:** Exploratory Data Analysis, Predictive Modeling, and Data Visualization.
+- **Data Science:** Exploratory Data Analysis, Predictive Modeling, Statistical Analysis, and Data Visualization.
 - **Low-Resource Languages:** NLP approaches for regional and underrepresented languages, particularly Malay and Kerinci.
 - **AI in Education:** Exploring AI applications in teaching, learning, and educational research.
+
+---
 
 ## 💻 Technical Skills
 
@@ -48,15 +53,14 @@ I believe technology and research can create meaningful contributions to society
 
 ## 📚 Featured Research & Projects
 
-Here are some of the research and project areas I work on:
-
 | Research / Project | Description | Technologies |
 |---|---|---|
 | NLP for Low-Resource Languages | Language representation and NLP for regional languages | Python, Transformers |
+| Human-Computer Interaction | User experience, usability evaluation, and interaction design | HCI, UX Research |
 | Sentiment Analysis | Indonesian social media sentiment classification | Python, NLP |
 | Concrete Strength Prediction | Predictive modeling using machine learning algorithms | Scikit-learn, Pandas |
 | Tourism Image Classification | Image classification for tourism-related datasets | TensorFlow, Deep Learning |
-| Educational Technology | AI applications and technology in education | AI, Data Science |
+| AI in Education | Exploring AI applications in teaching and learning | AI, Data Science |
 
 *More research implementations and source code will be added as projects develop.*
 
@@ -75,10 +79,10 @@ Here are some of the research and project areas I work on:
 
 ---
 
-## 🎓 Academic Background
+## 🎓 Education & Academic Background
 
-- **Master's Degree (M.T.)** – Information Technology, Universitas Gadjah Mada (UGM).
-- **Bachelor's Degree (S.Kom.)** – Informatics Engineering, Universitas Jambi.
+- **Master of Engineering (M.Eng.)** – Master's Program in Information Technology, Universitas Gadjah Mada (UGM), Indonesia.
+- **Bachelor of Engineering (S.T.)** – Informatics, Universitas Bengkulu, Indonesia.
 
 **Current Position:** Lecturer, Information Systems Study Program, Universitas Jambi, Indonesia.
 
@@ -88,20 +92,21 @@ Here are some of the research and project areas I work on:
 
 - Advancing research in Natural Language Processing.
 - Exploring Transformer architectures for low-resource languages.
+- Investigating Human-Computer Interaction and human-centered AI.
 - Strengthening Machine Learning and Deep Learning research.
-- Building reproducible research projects and open-source contributions.
 - Exploring AI applications in education.
+- Building reproducible research projects and open-source contributions.
 
 ---
 
 ## 🤝 Let's Connect
 
-I am open to academic collaboration, research discussions, knowledge sharing, and open-source projects related to AI, NLP, Machine Learning, and Data Science.
+I am open to academic collaboration, research discussions, knowledge sharing, and open-source projects related to Artificial Intelligence, NLP, HCI, Machine Learning, and Data Science.
 
 **Let's learn, research, and build something meaningful together!**
 
 <p align="center">
-  <i>Research • Innovation • Collaboration</i>
+  <i>Research • Innovation • Human-Centered Technology • Collaboration</i>
 </p>
 
 <p align="center">
