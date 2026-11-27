@@ -66,19 +66,6 @@ I believe that combining technology, research, and human-centered design can cre
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zainil-abidin-unja&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" alt="GitHub Statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zainil-abidin-unja&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=zainil-abidin-unja&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
-
----
-
 ## 🎓 Education & Academic Background
 
 - **Master of Engineering (M.Eng.)** – Master's Program in Information Technology, Universitas Gadjah Mada (UGM), Indonesia.
